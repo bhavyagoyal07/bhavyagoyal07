@@ -2,7 +2,7 @@
 
 # Bhavya Goyal
 
-**Data Science & AI/ML · Engineering Student **
+**Data Science & AI/ML · Engineering Student**
 
 Thapar Institute of Engineering & Technology
 
